@@ -16,7 +16,7 @@
 
 # ---- Project settings (edit these) ----------------------------------------
 PROJECT  ?= my_design
-TOP      ?= top
+TOP      ?= LED_Toggle_Project
 PART     ?= xc7a35tcpg236-1
 JOBS     ?= 4
 
